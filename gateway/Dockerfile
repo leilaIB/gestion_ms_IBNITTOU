@@ -1,0 +1,9 @@
+FROM openjdk:17-jdk-slim
+
+WORKDIR /app
+
+COPY target/gateway-1.0.0.jar app.jar
+
+EXPOSE 9999
+
+ENTRYPOINT ["java", "-jar", "app.jar"]

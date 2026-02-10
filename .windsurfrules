@@ -1,0 +1,43 @@
+# Windsurf Rules - Auto-approve Configuration
+
+# Auto-approve Maven commands
+auto_approve:
+  - "mvn clean install"
+  - "mvn compile"
+  - "mvn test"
+  - "mvn package"
+  - "mvn spring-boot:run"
+  - "docker-compose up"
+  - "docker-compose down"
+  - "docker-compose build"
+
+# Auto-approve file operations
+auto_approve_files:
+  - "*.java"
+  - "*.xml"
+  - "*.properties"
+  - "*.yml"
+  - "*.yaml"
+  - "Dockerfile"
+  - "README.md"
+
+# Auto-approve directory operations
+auto_approve_directories:
+  - "src/"
+  - "target/"
+  - "build/"
+
+# Skip confirmation for these patterns
+skip_confirmation:
+  - "mkdir"
+  - "touch"
+  - "echo"
+  - "cat"
+  - "ls"
+  - "dir"
+
+# Development environment settings
+development:
+  auto_build: true
+  auto_test: true
+  auto_deploy: false
